@@ -19,8 +19,3 @@ C17,C17_Matrix.java,Java,arrays,manubeau7/java-programs,src/arrays/Matrix.java,h
 C18,C18_DefangIPAddress.java,Java,strings,manubeau7/java-programs,src/strings/DefangIPAddress.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/DefangIPAddress.java,0,14,377,C18_DefangIPAddress
 C19,C19_RemoveDuplicateChars.java,Java,strings,manubeau7/java-programs,src/strings/RemoveDuplicateChars.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/RemoveDuplicateChars.java,0,14,382,C19_RemoveDuplicateChars
 C20,C20_GoalParser.java,Java,strings,manubeau7/java-programs,src/strings/GoalParser.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/GoalParser.java,0,14,390,C20_GoalParser
-C21,C21_LongestWord.java,Java,strings,manubeau7/java-programs,src/strings/LongestWord.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/LongestWord.java,0,14,444,C21_LongestWord
-C22,C22_ReverseWords.java,Java,strings,manubeau7/java-programs,src/strings/ReverseWords.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/ReverseWords.java,0,15,421,C22_ReverseWords
-C23,C23_LengthOfLastWord.java,Java,strings,manubeau7/java-programs,src/strings/LengthOfLastWord.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/LengthOfLastWord.java,0,19,509,C23_LengthOfLastWord
-C24,C24_AnagramCheck.java,Java,strings,manubeau7/java-programs,src/strings/AnagramCheck.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/AnagramCheck.java,0,24,563,C24_AnagramCheck
-C25,C25_FirstNonRepeating.java,Java,strings,manubeau7/java-programs,src/strings/FirstNonRepeating.java,https://github.com/manubeau7/java-programs/blob/main/src/strings/FirstNonRepeating.java,0,24,689,C25_FirstNonRepeating
